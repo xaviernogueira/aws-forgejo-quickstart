@@ -1,7 +1,7 @@
 # Escape GitHub -> self-hosted Forgejo!
 It's your private code, you shouldn't have to pay for "enterprise" to protect your IP from training AI.
 
-This is simply my own homelab AWS terraform that I decided could help others escape GitHub ASAP.
+This is simply my own homelab AWS terraform that I decided could help others escape GitHub (or just experiment).
 Once spun up you have a full GitHub-like UI with authentication, organizations, actions, and other useful tools.
 
 Note that the total cost of these services with the default config here is ~$30USD/month, but will depend on region.
